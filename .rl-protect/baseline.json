@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-05T15:45:34+0000",
+  "generated": "2026-12-06T15:47:14+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-05T15:45:34Z",
+    "timestamp": "2026-12-06T15:47:13Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -11253,6 +11253,16 @@
     },
     {
       "purl": "pkg:npm/%40esbuild/linux-x64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.25.12",
       "category": "vulnerabilities",
       "id": "CVE-2026-97054",
       "status": "fail",
