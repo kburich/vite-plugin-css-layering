@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-06T15:47:14+0000",
+  "generated": "2026-12-07T19:52:58+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-06T15:47:13Z",
+    "timestamp": "2026-12-07T19:52:57Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -7154,6 +7154,26 @@
       "score": 7.5
     },
     {
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/linux-mips64el@0.21.5",
       "category": "vulnerabilities",
       "id": "CVE-2023-45288",
@@ -8172,6 +8192,16 @@
       "title": "HTTP/2 servers may crash due to concurrent modification of the HPACK encoder.",
       "severity": "standard",
       "score": 7.5
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
     },
     {
       "purl": "pkg:npm/%40esbuild/linux-ppc64@0.21.5",
@@ -18797,16 +18827,6 @@
       "title": "JS-YAML has a quadratic CPU consumption vulnerability in !!omap resolution.",
       "severity": "standard",
       "score": 7.5
-    },
-    {
-      "purl": "pkg:npm/micromatch@4.0.8",
-      "category": "vulnerabilities",
-      "id": "CVE-2026-93687",
-      "status": "fail",
-      "count": 1,
-      "title": "Braces contains a stack overflow vulnerability in recursive AST walkers.",
-      "severity": "standard",
-      "score": 8.699999809265137
     },
     {
       "purl": "pkg:npm/minimatch@10.2.4",
