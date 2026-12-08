@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-07T19:52:58+0000",
+  "generated": "2026-12-08T18:44:35+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-07T19:52:57Z",
+    "timestamp": "2026-12-08T18:44:34Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -4058,6 +4058,16 @@
       "score": 7.5
     },
     {
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/linux-arm64@0.21.5",
       "category": "hardening",
       "id": "hardening",
@@ -13160,6 +13170,16 @@
       "title": "HTTP/2 servers may crash due to concurrent modification of the HPACK encoder.",
       "severity": "standard",
       "score": 7.5
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
     },
     {
       "purl": "pkg:npm/%40esbuild/openbsd-x64@0.21.5",
