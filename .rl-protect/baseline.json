@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-09T21:18:11+0000",
+  "generated": "2026-12-10T23:02:32+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-09T21:18:10Z",
+    "timestamp": "2026-12-10T23:02:31Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -5106,6 +5106,16 @@
       "score": 7.5
     },
     {
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/linux-ia32@0.21.5",
       "category": "hardening",
       "id": "hardening",
@@ -8214,6 +8224,16 @@
       "score": 5.900000095367432
     },
     {
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/linux-ppc64@0.21.5",
       "category": "vulnerabilities",
       "id": "CVE-2023-45288",
@@ -12750,6 +12770,16 @@
       "title": "HTTP/2 servers may crash due to concurrent modification of the HPACK encoder.",
       "severity": "standard",
       "score": 7.5
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
     },
     {
       "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
@@ -16269,6 +16299,16 @@
     },
     {
       "purl": "pkg:npm/%40esbuild/win32-arm64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
       "category": "vulnerabilities",
       "id": "CVE-2026-97054",
       "status": "fail",
@@ -18382,6 +18422,16 @@
       "title": "HTTP/2 servers may crash due to concurrent modification of the HPACK encoder.",
       "severity": "standard",
       "score": 7.5
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
     },
     {
       "purl": "pkg:npm/%40humanfs/node@0.16.7",
