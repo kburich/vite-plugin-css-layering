@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-12T22:26:25+0000",
+  "generated": "2026-12-13T21:54:52+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-12T22:26:24Z",
+    "timestamp": "2026-12-13T21:54:51Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -1010,6 +1010,16 @@
       "score": 7.5
     },
     {
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.21.5",
       "category": "vulnerabilities",
       "id": "CVE-2023-45288",
@@ -10292,6 +10302,16 @@
       "title": "HTTP/2 servers may crash due to concurrent modification of the HPACK encoder.",
       "severity": "standard",
       "score": 7.5
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
     },
     {
       "purl": "pkg:npm/%40esbuild/linux-x64@0.21.5",
