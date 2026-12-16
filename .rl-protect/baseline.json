@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-16T02:28:10+0000",
+  "generated": "2026-12-16T17:23:50+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-16T02:28:09Z",
+    "timestamp": "2026-12-16T17:23:49Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -6204,6 +6204,16 @@
       "score": 5.900000095367432
     },
     {
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
       "purl": "pkg:npm/%40esbuild/linux-loong64@0.21.5",
       "category": "vulnerabilities",
       "id": "CVE-2023-45288",
@@ -14323,6 +14333,16 @@
     },
     {
       "purl": "pkg:npm/%40esbuild/openbsd-x64@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
       "category": "vulnerabilities",
       "id": "CVE-2026-97054",
       "status": "fail",
@@ -17477,6 +17497,16 @@
     },
     {
       "purl": "pkg:npm/%40esbuild/win32-ia32@0.21.5",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-97054",
+      "status": "fail",
+      "count": 1,
+      "title": "CVE-2026-97054",
+      "severity": "standard",
+      "score": 5.900000095367432
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
       "category": "vulnerabilities",
       "id": "CVE-2026-97054",
       "status": "fail",
@@ -19447,16 +19477,6 @@
       "title": "Launch-editor allows arbitrary path access, including Windows UNC paths, potentially leaking NTLMv2 password hashes.",
       "severity": "standard",
       "score": 5.5
-    },
-    {
-      "purl": "pkg:npm/vitest@2.1.9",
-      "category": "vulnerabilities",
-      "id": "CVE-2025-24964",
-      "status": "fail",
-      "count": 1,
-      "title": "Vitest is vulnerable to arbitrary remote Code Execution via Cross-site WebSocket hijacking attacks when accessing a malicious website while the API server is listening.",
-      "severity": "standard",
-      "score": 9.600000381469727
     },
     {
       "purl": "pkg:npm/vitest@2.1.9",
