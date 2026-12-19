@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-17T13:24:40+0000",
+  "generated": "2026-12-19T12:28:31+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-17T13:24:40Z",
+    "timestamp": "2026-12-19T12:28:30Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -88,6 +88,16 @@
       "title": "Vitest is vulnerable to code injection via unauthenticated manual mock registration, allowing an attacker to execute arbitrary JavaScript on the development-server origin.",
       "severity": "standard",
       "score": 4.699999809265137
+    },
+    {
+      "purl": "pkg:npm/%40vitest/mocker@2.1.9",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-140097",
+      "status": "warn",
+      "count": 1,
+      "title": "Vite is vulnerable to arbitrary code execution and local file disclosure due to unescaped request-derived module identifiers in its development server.",
+      "severity": "standard",
+      "score": 9.100000381469727
     },
     {
       "purl": "pkg:npm/%40vitest/mocker@2.1.9",
