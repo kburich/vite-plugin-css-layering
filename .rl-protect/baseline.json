@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "generated": "2026-12-19T12:28:31+0000",
+  "generated": "2026-12-21T15:43:45+0000",
   "manifest": "pnpm-lock.yaml",
   "scan": {
-    "timestamp": "2026-12-19T12:28:30Z",
+    "timestamp": "2026-12-21T15:43:44Z",
     "catalogue": 7,
     "profile": "Open Source [baseline]",
     "schema": 1
@@ -383,9 +383,19 @@
       "id": "CVE-2026-118764",
       "status": "warn",
       "count": 1,
-      "title": "minimatch is vulnerable to excessive CPU and memory consumption via crafted glob expressions.",
+      "title": "minimatch is vulnerable to a denial of service via globParts amplification, allowing excessive CPU and memory consumption during pattern compilation.",
       "severity": "standard",
       "score": 6.900000095367432
+    },
+    {
+      "purl": "pkg:npm/minimatch@10.2.4",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-140006",
+      "status": "warn",
+      "count": 1,
+      "title": "minimatch's escape function can produce patterns that do not exclusively match the supplied literal input, potentially leading to unintended string matches or failures.",
+      "severity": "standard",
+      "score": 5.400000095367432
     },
     {
       "purl": "pkg:npm/nanoid@3.3.11",
@@ -626,6 +636,16 @@
       "title": "Vite is vulnerable to a directory traversal vulnerability, allowing access to files outside the project root on non-Windows development servers.",
       "severity": "standard",
       "score": 6.300000190734863
+    },
+    {
+      "purl": "pkg:npm/vite@6.4.1",
+      "category": "vulnerabilities",
+      "id": "CVE-2026-140097",
+      "status": "fail",
+      "count": 1,
+      "title": "Vite is vulnerable to arbitrary code execution and local file disclosure due to unescaped request-derived module identifiers in its development server.",
+      "severity": "standard",
+      "score": 9.100000381469727
     },
     {
       "purl": "pkg:npm/vite@6.4.1",
